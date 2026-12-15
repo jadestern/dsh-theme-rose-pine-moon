@@ -13,7 +13,7 @@
  */
 
 /** Stylesheet identity used for the data attributes and duplicate removal. */
-const STYLE_ID = '@local/dsh-theme-rose-pine-moon/palette.css'
+const STYLE_ID = 'dsh-theme-rose-pine-moon/palette.css'
 
 /**
  * Rosé Pine Dawn — the light palette.
@@ -298,7 +298,7 @@ function nerdFontFaces() {
 
 /** The complete stylesheet for both palettes. */
 function stylesheet() {
-  return `/* Rosé Pine Dawn + Moon — @local/dsh-theme-rose-pine-moon */
+  return `/* Rosé Pine Dawn + Moon — dsh-theme-rose-pine-moon */
 ${nerdFontFaces()}
 html { background-color: ${DAWN.base} !important; }
 html:has(body[data-ds-dark-theme]) { background-color: ${MOON.base} !important; }
@@ -316,7 +316,7 @@ function apply(ctx) {
     if (typeof document === 'undefined' || !document.head) return () => {}
     document.querySelector(`style[data-plugin-css="${STYLE_ID}"]`)?.remove()
     const style = document.createElement('style')
-    style.dataset.plugin = '@local/dsh-theme-rose-pine-moon'
+    style.dataset.plugin = 'dsh-theme-rose-pine-moon'
     style.dataset.pluginCss = STYLE_ID
     style.textContent = stylesheet()
     document.head.appendChild(style)
@@ -325,7 +325,7 @@ function apply(ctx) {
 }
 
 window.__ModuleLoader__.load({
-  id: '@local/dsh-theme-rose-pine-moon',
+  id: 'dsh-theme-rose-pine-moon',
   factory() {
     return { apply }
   },

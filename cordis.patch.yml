@@ -5,4 +5,4 @@
 # half injects one stylesheet that remaps the --dsw-* palette tokens.
 - insert:
     - id: theme-rose-pine-moon
-      name: '@local/dsh-theme-rose-pine-moon'
+      name: 'dsh-theme-rose-pine-moon'
