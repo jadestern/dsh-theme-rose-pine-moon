@@ -1,0 +1,8 @@
+# Rosé Pine Moon theme bundle layer.
+#
+# The row only mounts the inert Host half; the browser half is discovered from
+# package.json#dsh.client and served by the client module system. The browser
+# half injects one stylesheet that remaps the --dsw-* palette tokens.
+- insert:
+    - id: theme-rose-pine-moon
+      name: '@local/dsh-theme-rose-pine-moon'
